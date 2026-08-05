@@ -1,16 +1,9 @@
 --[[
     PocketBook: use the current book cover as the SLEEP / LOCK screen.
 
-    PocketBook has three separate images, and only this one is unhandled:
-
-      boot logo      - KOReader's coverimage plugin already sets it natively,
-                       by calling the firmware's `iv2sh WriteStartupLogo`.
-      shutdown logo  - a firmware setting. Personalize -> Logos -> Power-off
-                       Logo -> "Random logo" makes it pick from
-                       system/logo/offlogo/, which is where coverimage writes
-                       cover.bmp. No patch needed; see the KOReader wiki.
-      sleep / lock   - system/resources/Line/taskmgr_lock_background*.bmp.
-                       Nothing writes these. That is what this patch does.
+    PocketBook reads the sleep/lock screen from
+    system/resources/Line/taskmgr_lock_background*.bmp. Nothing writes those
+    files, so this patch copies KOReader's cover image there.
 
     It hooks CoverImage:updatePocketBookBootLogo, which the plugin calls from
     all four of its cover-write paths (book open, book close, rotation), and
