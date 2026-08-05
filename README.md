@@ -9,7 +9,7 @@ It does **not** touch `system/logo/offlogo/pb_shutdownlogo.bmp` — that one is 
 ## Requirements
 
 - PocketBook device
-- KOReader **2026.03+** (hooks `CoverImage:updatePocketBookBootLogo`, added in [PR #14985](https://github.com/koreader/koreader/pull/14985))
+- KOReader **2026.03** or newer
 - `coverimage` plugin enabled (ships with KOReader)
 
 ## Install
@@ -40,7 +40,7 @@ PocketBook Era (PB700), firmware 6.8, KOReader v2026.07.1. Other models likely w
 
 ## Uninstall
 
-Delete the patch file, or create `patches/.patches_disabled` to disable all patches. The two generated `.bmp` files under `system/resources/Line/` can be removed too.
+Delete the patch file.
 
 ## Credits
 
