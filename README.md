@@ -30,8 +30,6 @@ With a book open: gear → **Screen → Cover image**
 - Leave the path as `/mnt/ext1/system/logo/offlogo/cover.bmp`
 - **Size, background and format** → scale, grey background, **BMP**
 
-In PocketBook settings → *Saving Power*: **auto screen lock** on, **power off after** off.
-
 ## Known behaviour
 
 PocketBook caches the lock image in memory. After starting a new book the sleep screen may show the previous cover until you power cycle. That's firmware behaviour, not fixable from KOReader.
